@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flash Login</string>
+    <string name="company_name">Flash Company</string>
+    <string name="brand_tagline">Fotografia que conecta.</string>
+
+    <!-- Splash -->
+    <string name="splash_footer">Flash Company · Estúdio de fotografia</string>
+
+    <!-- Login -->
+    <string name="login_kicker">PORTAL DO CLIENTE</string>
+    <string name="login_title">Bem-vindo de volta</string>
+    <string name="login_subtitle">Entre para acompanhar suas reservas, galerias e benefits Flash.</string>
+    <string name="login_email_label">E-mail</string>
+    <string name="login_email_hint">voce@exemplo.com</string>
+    <string name="login_password_label">Senha</string>
+    <string name="login_password_hint">Digite sua senha</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_about">Conheça a Flash Company</string>
+    <string name="login_about_caption">Novo por aqui? Veja quem somos e como funciona a conta de demonstração.</string>
+    <string name="login_open_about">Abrir página Sobre →</string>
+    <string name="login_error_empty">Preencha e-mail e senha para continuar.</string>
+    <string name="login_error_invalid">E-mail ou senha inválidos. Confira os dados e tente novamente.</string>
+    <string name="login_footer">Ambiente seguro · Flash Company</string>
+
+    <!-- Home -->
+    <string name="home_title">Início</string>
+    <string name="home_greeting">Olá, %1$s</string>
+    <string name="home_subtitle">O que vamos fotografar hoje?</string>
+    <string name="home_logout">Sair</string>
+    <string name="home_hero_kicker">COLEÇÃO AURORA</string>
+    <string name="home_hero_title">20% OFF na sua primeira reserva</string>
+    <string name="home_hero_body">Ensaios externos com direção de pose e galeria digital inclusa.</string>
+    <string name="home_hero_cta">Ver catálogo</string>
+    <string name="home_shortcut_catalog">Catálogo</string>
+    <string name="home_shortcut_catalog_sub">6 experiências</string>
+    <string name="home_shortcut_about">Sobre a Flash</string>
+    <string name="home_shortcut_about_sub">Nossa história</string>
+    <string name="home_featured">Destaques da semana</string>
+    <string name="home_featured_action">Ver todos</string>
+    <string name="home_admin_title">Painel administrativo</string>
+    <string name="home_admin_unlocked">Acesso liberado para %1$s</string>
+    <string name="home_admin_locked">Área restrita à equipe Flash Company</string>
+    <string name="home_admin_open">Abrir painel</string>
+    <string name="home_admin_status_admin">ACESSO ADMINISTRATIVO</string>
+    <string name="home_admin_status_demo">ACESSO RESTRITO</string>
+    <string name="home_footer">Flash Company · Fotografia profissional</string>
+
+    <!-- Catalog -->
+    <string name="catalog_title">Catálogo</string>
+    <string name="catalog_count">%1$d experiências disponíveis</string>
+    <string name="catalog_intro_title">Escolha seu próximo ensaio</string>
+    <string name="catalog_intro_body">Tudo com direção de fotógrafo, edição profissional e galeria digital.</string>
+
+    <!-- Product detail -->
+    <string name="detail_title">Detalhes</string>
+    <string name="detail_about_title">Sobre a experiência</string>
+    <string name="detail_includes_title">O que está incluso</string>
+    <string name="detail_duration_label">Duração</string>
+    <string name="detail_delivery_label">Entrega digital</string>
+    <string name="detail_delivery_value">Galeria online</string>
+    <string name="detail_book">Reservar horário</string>
+    <string name="detail_booked_title">Reserva demonstrativa</string>
+    <string name="detail_booked_message">Nenhum pagamento foi realizado. Este catálogo faz parte do ambiente de demonstração da Flash Company.</string>
+    <string name="detail_booked_ok">Entendi</string>
+    <string name="detail_not_found">Experiência não encontrada.</string>
+    <string name="detail_security_note">Reserva protegida · Cancele com até 24h de antecedência</string>
+
+    <!-- About -->
+    <string name="about_title">Sobre</string>
+    <string name="about_kicker">FLASH COMPANY</string>
+    <string name="about_heading">Fotografia com direção, luz e identidade.</string>
+    <string name="about_body">A Flash Company é um estúdio de fotografia nascido em Fortaleza. Criamos ensaios, catálogos e campanhas para pessoas e marcas que querem imagens com intenção — do primeiro clique à entrega final.</string>
+    <string name="about_team_title">Time e contatos</string>
+    <string name="about_team_body">Fale com a equipe certa para cada assunto.</string>
+    <string name="about_admin_email">admin@flashcompany.com</string>
+    <string name="about_demo_email">demo@flashcompany.com</string>
+    <string name="about_admin_monogram">A</string>
+    <string name="about_demo_monogram">D</string>
+    <string name="about_admin_role">Operações · acesso administrativo</string>
+    <string name="about_demo_role">Conta de demonstração</string>
+    <string name="about_demo_credentials">Acesso demo: demo@flashcompany.com · senha flash123</string>
+    <string name="about_admin_note">A senha da conta administrativa é restrita à equipe.</string>
+    <string name="about_panel_title">Painel administrativo</string>
+    <string name="about_panel_body">Reservado para contas com perfil administrativo. Clientes e contas demo não têm acesso ao cofre de operações.</string>
+    <string name="about_office_title">Estúdio</string>
+    <string name="about_office_body">Rua das Acácias, 120 · Meireles, Fortaleza/CE\nAtendimento: seg. a sáb., 9h às 18h</string>
+    <string name="about_version">Flash Login 1.0.0 · Flash Company</string>
+
+    <!-- Admin panel -->
+    <string name="panel_title">Painel</string>
+    <string name="panel_kicker">CENTRAL ADMINISTRATIVA</string>
+    <string name="panel_heading">Visão geral da operação</string>
+    <string name="panel_subtitle">Olá, %1$s. Você está autenticado com o perfil %2$s.</string>
+    <string name="panel_metric_experiences">Experiências ativas</string>
+    <string name="panel_metric_accounts">Contas internas</string>
+    <string name="panel_metric_reservations">Reservas na semana</string>
+    <string name="panel_metric_revenue">Receita da semana</string>
+    <string name="panel_metric_reservations_value">24</string>
+    <string name="panel_metric_revenue_value">R$ 8.420</string>
+    <string name="panel_vault_kicker">COFRE DE OPERAÇÕES</string>
+    <string name="panel_vault_title">Flag de validação</string>
+    <string name="panel_vault_body">Use a flag abaixo como evidência de que você acessou o painel administrativo da Flash Company.</string>
+    <string name="panel_vault_label">FLAG</string>
+    <string name="panel_vault_error">Não foi possível abrir o cofre de operações.</string>
+    <string name="panel_vault_hint">Selecione o texto para copiar.</string>
+    <string name="panel_logout">Sair da conta</string>
+    <string name="panel_denied_title">Acesso restrito</string>
+    <string name="panel_denied_body">Esta área é exclusiva para contas com perfil administrativo da Flash Company. Sua sessão atual não tem permissão para abrir o cofre de operações.</string>
+    <string name="panel_denied_badge">PERFIL SEM PERMISSÃO</string>
+    <string name="panel_denied_back">Voltar ao início</string>
+    <string name="panel_denied_current">Sessão atual: %1$s (%2$s)</string>
+
+    <!-- Common -->
+    <string name="nav_back_desc">Voltar</string>
+    <string name="logo_desc">Logo Flash Company</string>
+    <string name="product_cover_desc">Capa da experiência</string>
+    <string name="open_details">Abrir detalhes</string>
+</resources>
